@@ -1,0 +1,32 @@
+{
+  "trained_on": "PaySim TRANSFER and CASH_OUT rows, steps 1-323",
+  "validated_on": "steps 323-377",
+  "test_period_used": false,
+  "features_full": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "amount_to_orig_balance",
+    "empties_account",
+    "overdraft",
+    "orig_balance_zero",
+    "dest_balance_zero"
+  ],
+  "features_no_shortcut": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "orig_balance_zero",
+    "dest_balance_zero"
+  ],
+  "hgb_params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 31,
+    "max_iter": 100
+  },
+  "note": "Synthetic PaySim data. Candidate models only; threshold and test evaluation are done in Phase 5."
+}

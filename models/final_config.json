@@ -1,0 +1,47 @@
+{
+  "model_name": "hgb ROBUST",
+  "model_file": "final_model.joblib",
+  "features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "amount_to_orig_balance",
+    "empties_account",
+    "overdraft",
+    "orig_balance_zero",
+    "dest_balance_zero"
+  ],
+  "alert_threshold": 0.8798266330792351,
+  "threshold_policy": "false-alarm budget of 0.1% of honest transactions, set on the validation period",
+  "scope": "only TRANSFER and CASH_OUT transactions are scored; other types pass automatically",
+  "trained_on_steps": [
+    1,
+    323
+  ],
+  "validated_on_steps": [
+    323,
+    377
+  ],
+  "tested_on_steps": [
+    377,
+    743
+  ],
+  "test_results": {
+    "original": {
+      "recall_pct": 100.0,
+      "false_alarms": 400,
+      "false_alarm_rate_pct": 0.097
+    },
+    "adapted_in_range": {
+      "recall_pct": 88.9,
+      "false_alarms": 400
+    },
+    "adapted_out_of_range": {
+      "recall_pct": 54.2,
+      "false_alarms": 400
+    }
+  },
+  "data_note": "PaySim is synthetic data; results do not describe real-world performance."
+}

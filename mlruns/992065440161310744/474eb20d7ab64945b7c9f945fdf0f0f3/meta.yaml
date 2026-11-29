@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/HomePC/Documents/ShopSmart%20retail%20analytics%20data%20science%20project/Mobile-money-fraud-detection/mlruns/992065440161310744/474eb20d7ab64945b7c9f945fdf0f0f3/artifacts
+end_time: 1795945448247
+entry_point_name: ''
+experiment_id: '992065440161310744'
+lifecycle_stage: active
+run_id: 474eb20d7ab64945b7c9f945fdf0f0f3
+run_name: logreg FULL
+run_uuid: 474eb20d7ab64945b7c9f945fdf0f0f3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795945447890
+status: 3
+tags: []
+user_id: HomePC
